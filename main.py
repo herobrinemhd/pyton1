@@ -1,0 +1,5 @@
+print("my name is arpan")
+print("iam 14 years old")
+print("my school name is powai english high school")
+print("my favourite food is pav bhagi")
+print("my favourite coloer is red")
